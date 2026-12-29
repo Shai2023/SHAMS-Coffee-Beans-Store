@@ -43,3 +43,12 @@ Developed as a three-member university team project.
 ---
 
 This repository documents the project scope and my database-design contribution.
+
+## Repository Structure
+
+- `app/` — selected PHP application modules, shared layout, stylesheet, and a safe database-configuration template.
+- The original project package also references SQL setup scripts (`shamsstore_fixed.sql` and `SHAMS_Group8_SQL_Queries_v6.sql`); these were not included in the ZIP supplied for this update and still need to be added.
+
+## Run Locally
+
+The complete application requires the database schema and sample-data SQL scripts. Configure a local database connection in `app/db.php` and run the application with XAMPP. Never publish real database credentials.
