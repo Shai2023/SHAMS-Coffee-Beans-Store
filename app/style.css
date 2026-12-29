@@ -1,0 +1,26 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Palatino Linotype','Book Antiqua',Georgia,serif}
+body{background:#FFFAF0;color:#3E2723;display:flex;flex-direction:column;min-height:100vh}
+.navbar{background:#261913;color:#FFFAF0;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #e6dccf}
+.navbar .logo{font-size:1.6rem;font-weight:bold;color:#F5F5DC;letter-spacing:.5px}
+.navbar nav a{color:#F5F5DC;text-decoration:none;margin-left:18px;font-size:.95rem;padding:8px 16px;border-radius:25px}
+.navbar nav a:hover{background:#3E2723;color:#fff}
+.container{width:92%;max-width:1150px;margin:35px auto;background:#fff;padding:35px;border-radius:20px;border:1px solid #eadfce;box-shadow:0 8px 25px rgba(62,39,35,.06);flex:1}
+h1,h2{margin-bottom:22px;color:#261913;font-weight:normal;font-size:1.8rem}
+.product-list{display:flex;flex-direction:column;gap:15px;margin-top:20px}
+.product-card{display:flex;align-items:center;justify-content:space-between;background:#FFFAF0;border:1px solid #e6dccf;border-radius:16px;padding:18px 24px;gap:20px;flex-wrap:wrap}
+.product-icon{width:65px;height:65px;background:#ebe0d0;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0}
+.product-info{flex:2;min-width:200px}.product-info h3{color:#261913;font-size:1.2rem;margin-bottom:5px}
+.product-badge{display:inline-block;background:#ebe0d0;color:#3E2723;font-size:.8rem;padding:3px 10px;border-radius:12px;margin-bottom:6px}
+.product-meta{text-align:right;min-width:130px}.product-price{font-size:18px;font-weight:bold;color:#261913}
+table{width:100%;border-collapse:collapse;margin-top:20px;background:#fff;border-radius:12px;border:1px solid #e6dccf}
+table th,table td{padding:14px 16px;border-bottom:1px solid #ede4d8;text-align:left}
+table th{background:#FFFAF0;color:#3E2723;font-weight:bold;font-size:.9rem}
+.btn{display:inline-block;padding:10px 20px;background:#261913;color:#FFFAF0;text-decoration:none;border:0;border-radius:25px;cursor:pointer;font-size:.9rem}
+.btn:hover{background:#3E2723}.btn-danger{background:#795548;color:#FFFAF0}.btn-danger:hover{background:#5d4037}
+.form-group{margin-bottom:18px}.form-group label{display:block;margin-bottom:7px;font-weight:bold;color:#3E2723}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 15px;background:#FFFAF0;color:#3E2723;border:1px solid #d5c7b5;border-radius:12px;font-size:.95rem}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:#261913;background:#fff}
+.alert-success{background:#e8f5e9;color:#2e7d32;padding:14px;border-radius:12px;margin-bottom:18px;border:1px solid #a5d6a7}
+.alert-error{background:#ffebee;color:#c62828;padding:14px;border-radius:12px;margin-bottom:18px;border:1px solid #ef9a9a}
+.footer{background:#261913;color:#F5F5DC;text-align:center;padding:20px;margin-top:auto;font-size:.9rem}
+@media(max-width:760px){.navbar{padding:16px;gap:14px}.navbar nav a{display:inline-block;margin:4px;padding:7px 9px}.container{padding:18px;overflow-x:auto}}
